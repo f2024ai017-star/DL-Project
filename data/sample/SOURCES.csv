@@ -1,0 +1,26 @@
+file,true_class,dataset,licence,attribution
+akiec_ISIC_6066309.jpg,akiec,DERM12345,CC-BY,Imperial College London
+akiec_ISIC_5545769.jpg,akiec,DERM12345,CC-BY,Imperial College London
+akiec_ISIC_5932409.jpg,akiec,DERM12345,CC-BY,Imperial College London
+bcc_ISIC_6996365.jpg,bcc,DERM12345,CC-BY,Imperial College London
+bcc_ISIC_5205156.jpg,bcc,DERM12345,CC-BY,Imperial College London
+bcc_ISIC_0418242.jpg,bcc,DERM12345,CC-BY,Imperial College London
+bkl_ISIC_4366073.jpg,bkl,DERM12345,CC-BY,Imperial College London
+bkl_ISIC_1265670.jpg,bkl,DERM12345,CC-BY,Imperial College London
+bkl_ISIC_1035546.jpg,bkl,DERM12345,CC-BY,Imperial College London
+df_ISIC_2372585.jpg,df,DERM12345,CC-BY,Imperial College London
+df_ISIC_1377902.jpg,df,DERM12345,CC-BY,Imperial College London
+df_ISIC_1804050.jpg,df,DERM12345,CC-BY,Imperial College London
+mel_ISIC_3478164.jpg,mel,DERM12345,CC-BY,Imperial College London
+mel_ISIC_6100142.jpg,mel,DERM12345,CC-BY,Imperial College London
+mel_ISIC_3305729.jpg,mel,DERM12345,CC-BY,Imperial College London
+nv_ISIC_6184554.jpg,nv,DERM12345,CC-BY,Imperial College London
+nv_ISIC_4787334.jpg,nv,DERM12345,CC-BY,Imperial College London
+nv_ISIC_2822382.jpg,nv,DERM12345,CC-BY,Imperial College London
+scc_ISIC_2606455.jpg,scc,DERM12345,CC-BY,Imperial College London
+scc_ISIC_1128758.jpg,scc,DERM12345,CC-BY,Imperial College London
+scc_ISIC_1413940.jpg,scc,DERM12345,CC-BY,Imperial College London
+vasc_ISIC_0816235.jpg,vasc,DERM12345,CC-BY,Imperial College London
+vasc_ISIC_9262436.jpg,vasc,DERM12345,CC-BY,Imperial College London
+vasc_ISIC_7795866.jpg,vasc,DERM12345,CC-BY,Imperial College London
+not_a_skin_photo.jpg,none,a chart made in this project,,
